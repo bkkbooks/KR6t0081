@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0081/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0081/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0081_001-T.yaml, hash: 'sha256:492fb90b9076c2cc283661f2c490f725e404274ad3c4e2f7c944d0d488b96e3d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0081_001-T.markers.yaml, hash: 'sha256:39548bc2104d8b325a30f71b89539ed51612be15c9a0e8f5657402a47cf5c618'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 14902
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0081_T_001-0787a03.h.1
+    span:
+    - body
+    - 0
+    - 14902
+  label: 菩薩圓頓授戒灌頂記
+  type: section
+  level: 2
+metadata:
+  title: 菩薩圓頓授戒灌頂記
+  identifiers:
+    krp: KR6t0081
+    canon: T
+    vol: '74'
+    'no': '2383'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0081.xml
+  edition:
+    short: T
+hash: sha256:5c6c1932ccce5d84c5ca57c8fff7fa04221f4c0c15982b39ca89f7fb92e5c83e
